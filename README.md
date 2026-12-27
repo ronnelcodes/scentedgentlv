@@ -20,3 +20,9 @@ The "In the store right now" section in `index.html` has two blocks. Each has a 
 
 ## Photos
 See `PHOTO-CREDITS.md`.
+
+## Thank-you message and automatic reply
+After someone sends the form they see a thank-you with what happens next. The site also emails them a short automatic reply
+from this brand's public address, using the same Cloudflare Email Sending settings as the notification email. Sending to customers
+needs the Workers Paid plan and this domain set up under Email Sending. Until then the form still works and the reply is skipped.
+The Cloudflare logs show "auto_reply sent" or the reason it failed. Set the variable AUTO_REPLY to off to stop it.

@@ -99,3 +99,8 @@ footer{background:var(--espresso);color:#ffffffd9;padding-block:clamp(48px,6vw,8
 .offer ul{grid-template-columns:1fr 1fr}.bars{grid-template-columns:1fr 1fr}.bars img{height:210px;padding:16px 0}.bars h3{font-size:1.12rem}.cats ul{columns:1}
 .story>img{position:static;height:380px}.result{grid-template-columns:1fr}.result img{max-width:170px}form{margin-inline:calc(-1*var(--pad) + 8px)}.foot>div:first-child{grid-column:1/-1}.foot-line{max-width:none}form .btn{justify-self:stretch}.warmer img{max-width:260px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* What happens next, and a recap, on the thank-you screens */
+.sent ol.next{list-style:none;padding:0;margin:16px 0 0;counter-reset:n;display:block}.sent ol.next li{counter-increment:n;position:relative;padding:4px 0 0 54px;min-height:38px;margin:0}.sent ol.next li+li{margin-top:16px}.sent ol.next li::before{content:counter(n);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--espresso);color:#fff;font-weight:700;font-size:1.05rem;line-height:36px;text-align:center}
+.sent dl.recap{margin:26px 0 0;border-bottom:1px solid #30231D33}.sent dl.recap div{display:grid;grid-template-columns:minmax(96px,150px) 1fr;gap:12px;padding:11px 0;border-top:1px solid #30231D33}.sent dl.recap dt{color:var(--soft)}.sent dl.recap dd{margin:0;font-weight:700;overflow-wrap:anywhere}.sent [data-email],.sent strong{overflow-wrap:anywhere}
+.sent h2{font-size:clamp(1.5rem,2.2vw,1.9rem);margin-top:34px}.sent .row{margin-top:34px}.sent .lead{margin-top:14px}
