@@ -101,6 +101,10 @@ menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.set
 // Home: choose a feeling, see one bar
 $$('[name=feel]').forEach(r=>{const show=()=>$$('.match').forEach(m=>m.hidden=m.dataset.feel!==r.value);r.addEventListener('change',show);if(r.checked)show()});
 
+// Home: hide store offers once they end
+$$('[data-until]').forEach(o=>{if(Date.now()>=Date.parse(o.dataset.until))o.remove()});
+const now=$('.now');if(now&&!$('[data-until]',now))now.remove();
+
 // Shop: filter the shelf
 const desc=$('.mood-desc');
 $$('[data-mood]').forEach(b=>b.addEventListener('click',()=>{
