@@ -3,7 +3,7 @@
 Static HTML, CSS and JavaScript on Cloudflare Pages. No build step. `main` is the live site.
 
 ## Palette
-Onyx `#0D0D0D`, Royal Gold `#D4AF37`, Warm Bronze `#B8862B`, Cream `#F7F5F0`, Charcoal `#333333`, white. Set at the top of `styles.css`.
+Espresso `#30231D` (signature), Copper `#B87333`, Sandalwood `#C6A58B`, Warm Stone `#8D8982`, Cashmere Cream `#F1E7DA`, white behind product photos. Set at the top of `styles.css`. Copper is for lines and accents; small text uses Espresso or the darker `--copper-text`.
 
 ## When a bar leaves the Scentsy store
 - Home page picker and five picks: `index.html`
